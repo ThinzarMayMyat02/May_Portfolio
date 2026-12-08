@@ -99,3 +99,20 @@ The OceanBlue demo URL, CV and project screenshots have placeholders. Add the de
 ## Icon credits
 
 Bundled technology logos come from Devicon 2.17.0 and Simple Icons 14.0.0. Their license files are in `site/assets/icons/`. Related technologies use their framework or vendor logos. Concepts use line icons.
+
+
+## Deploy on GitHub Pages
+
+The workflow in `.github/workflows/deploy-pages.yml` builds and publishes the portfolio on every push to `main`. It can also be started manually from the repository’s Actions tab.
+
+In repository **Settings → Pages**, select **GitHub Actions** as the publishing source. The workflow uses the repository’s automatic GitHub token and the `github-pages` environment.
+
+Public URL: https://thinzarmaymyat02.github.io/May_Portfolio/
+
+To reproduce the production build locally, run:
+
+```sh
+python3 build.py --origin https://thinzarmaymyat02.github.io --base-path /May_Portfolio
+```
+
+The base path is used in the sitemap and robots reference. Page and asset links stay relative so navigation works under the repository URL. GitHub deployment status and errors are shown in the **Actions** tab.
