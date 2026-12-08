@@ -28,7 +28,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Build portfolio
-        run: python3 build.py --origin https://thinzarmaymat02.github.io --base-path /May_Portfolio
+        run: python3 build.py --origin https://thinzarmaymyat02.github.io --base-path /May_Portfolio
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
